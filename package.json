@@ -1,0 +1,5 @@
+{
+  "name": "Pay Per Laugh Comedy Club",
+  "description": "A real-time comedy club experience where you pay for every laugh detected by AI.",
+  "requestFramePermissions": ["camera"]
+}
